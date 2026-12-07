@@ -72,7 +72,7 @@
         {{#hasgrid}}
         <div class="vm-section-label">{{gridlabel}}</div>
         <ol class="vm-res-grid">
-            {{#grid}}<li class="{{#ok}}vm-ok{{/ok}}{{^ok}}vm-no{{/ok}}" title="{{title}}"><span class="vm-res-n">{{n}}</span>{{#ok}}{{#icons.check}}{{> mod_vocabmastery/icon}}{{/icons.check}}<span class="sr-only visually-hidden">{{correctlabel}}</span>{{/ok}}{{^ok}}{{#icons.close}}{{> mod_vocabmastery/icon}}{{/icons.close}}<span class="sr-only visually-hidden">{{wronglabel}}</span>{{/ok}}</li>{{/grid}}
+            {{#grid}}<li class="{{#ok}}vm-ok{{/ok}}{{^ok}}vm-no{{/ok}}" title="{{title}}"><span class="vm-res-n">{{n}}</span>{{#ok}}{{#icons.check}}{{> mod_vocabmastery/icon}}{{/icons.check}}<span class="visually-hidden">{{correctlabel}}</span>{{/ok}}{{^ok}}{{#icons.close}}{{> mod_vocabmastery/icon}}{{/icons.close}}<span class="visually-hidden">{{wronglabel}}</span>{{/ok}}</li>{{/grid}}
         </ol>
         {{/hasgrid}}
 
@@ -124,7 +124,7 @@
             <ul class="vm-res-review-list">
                 {{#review}}
                 <li class="{{#ok}}vm-ok{{/ok}}{{^ok}}vm-no{{/ok}}">
-                    <span class="vm-res-review-icon">{{#ok}}{{#icons.check}}{{> mod_vocabmastery/icon}}{{/icons.check}}<span class="sr-only visually-hidden">{{correctlabel}}</span>{{/ok}}{{^ok}}{{#icons.close}}{{> mod_vocabmastery/icon}}{{/icons.close}}<span class="sr-only visually-hidden">{{wronglabel}}</span>{{/ok}}</span>
+                    <span class="vm-res-review-icon">{{#ok}}{{#icons.check}}{{> mod_vocabmastery/icon}}{{/icons.check}}<span class="visually-hidden">{{correctlabel}}</span>{{/ok}}{{^ok}}{{#icons.close}}{{> mod_vocabmastery/icon}}{{/icons.close}}<span class="visually-hidden">{{wronglabel}}</span>{{/ok}}</span>
                     <span class="vm-res-review-main">
                         <span class="vm-word">{{full}}</span>{{#translation}} <span class="vm-muted">{{translation}}</span>{{/translation}}
                         {{#given}}<span class="vm-res-given">{{given}}</span>{{/given}}

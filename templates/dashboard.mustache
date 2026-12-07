@@ -120,7 +120,7 @@
             </div>
             <div class="vm-matrix-scroll">
                 <table class="vm-matrix">
-                    <thead><tr><th scope="col"><span class="sr-only visually-hidden">{{#str}}level, mod_vocabmastery{{/str}}</span></th>{{#cols}}<th scope="col">{{key}}</th>{{/cols}}</tr></thead>
+                    <thead><tr><th scope="col"><span class="visually-hidden">{{#str}}level, mod_vocabmastery{{/str}}</span></th>{{#cols}}<th scope="col">{{key}}</th>{{/cols}}</tr></thead>
                     <tbody>
                     {{#rows}}
                     <tr>
@@ -128,8 +128,8 @@
                         {{#cells}}
                         <td>
                             {{#has}}
-                            {{#url}}<a class="vm-cell vm-cell-{{status}}" href="{{url}}" title="{{name}} – {{statuslabel}}"><span class="sr-only visually-hidden">{{name}} – {{statuslabel}}</span>{{#passed}}{{#icon}}{{> mod_vocabmastery/icon}}{{/icon}}{{/passed}}{{#active}}{{realmastery}}{{/active}}{{#available}}{{#icon}}{{> mod_vocabmastery/icon}}{{/icon}}{{/available}}</a>{{/url}}
-                            {{^url}}<span class="vm-cell vm-cell-locked" title="{{name}} – {{statuslabel}}"><span class="sr-only visually-hidden">{{name}} – {{statuslabel}}</span></span>{{/url}}
+                            {{#url}}<a class="vm-cell vm-cell-{{status}}" href="{{url}}" title="{{name}} – {{statuslabel}}"><span class="visually-hidden">{{name}} – {{statuslabel}}</span>{{#passed}}{{#icon}}{{> mod_vocabmastery/icon}}{{/icon}}{{/passed}}{{#active}}{{realmastery}}{{/active}}{{#available}}{{#icon}}{{> mod_vocabmastery/icon}}{{/icon}}{{/available}}</a>{{/url}}
+                            {{^url}}<span class="vm-cell vm-cell-locked" title="{{name}} – {{statuslabel}}"><span class="visually-hidden">{{name}} – {{statuslabel}}</span></span>{{/url}}
                             {{/has}}
                         </td>
                         {{/cells}}
@@ -173,5 +173,5 @@
         {{/levels}}
         {{/hascontent}}
     </div>
-    <div class="sr-only visually-hidden" aria-live="polite" data-region="vm-live"></div>
+    <div class="visually-hidden" aria-live="polite" data-region="vm-live"></div>
 </div>
