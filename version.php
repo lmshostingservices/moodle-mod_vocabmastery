@@ -25,9 +25,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'mod_vocabmastery';
-$plugin->version   = 2026110900;
+$plugin->version   = 2026120700;
 $plugin->requires  = 2024042200; // Moodle 4.4.
-$plugin->supported = [404, 502];
+$plugin->supported = [404, 503];
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = '1.2.0';
+$plugin->release   = '1.2.1';
 $plugin->release_prev = '1.1.0';
