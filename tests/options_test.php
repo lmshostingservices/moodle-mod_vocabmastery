@@ -16,15 +16,17 @@
 
 namespace mod_vocabmastery;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\progress::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\engine::class)]
 /**
  * Tests for backward progression and hiding answers after the mastery check (1.1.0).
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\progress
+ * @covers     \mod_vocabmastery\engine
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\progress::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\engine::class)]
 final class options_test extends \advanced_testcase {
     /**
      * Two levels (A2, B1) of three lessons each, one word per lesson, and an enrolled learner.

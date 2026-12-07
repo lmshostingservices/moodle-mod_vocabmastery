@@ -16,15 +16,17 @@
 
 namespace mod_vocabmastery;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\engine::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\progress::class)]
 /**
  * Tests for answer checking, item mastery and topic passing.
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\engine
+ * @covers     \mod_vocabmastery\progress
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\engine::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\progress::class)]
 final class engine_test extends \advanced_testcase {
     /**
      * Activity with one topic of three nouns and an enrolled student.

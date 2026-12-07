@@ -16,6 +16,7 @@
 
 namespace mod_vocabmastery\local;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\local\credentials::class)]
 /**
  * Tests for the LMS Labs credential resolver.
  *
@@ -25,8 +26,8 @@ namespace mod_vocabmastery\local;
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\local\credentials
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\local\credentials::class)]
 final class credentials_test extends \advanced_testcase {
     /** @var bool whether Central Config is available on this site */
     protected bool $central;

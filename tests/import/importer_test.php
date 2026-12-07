@@ -19,15 +19,17 @@ namespace mod_vocabmastery\import;
 use mod_vocabmastery\engine;
 use mod_vocabmastery\instance;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\importer::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\table_parser::class)]
 /**
  * Tests for the importer: set columns, heuristics and replace mode.
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\import\importer
+ * @covers     \mod_vocabmastery\import\table_parser
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\importer::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\table_parser::class)]
 final class importer_test extends \advanced_testcase {
     /**
      * Empty activity.

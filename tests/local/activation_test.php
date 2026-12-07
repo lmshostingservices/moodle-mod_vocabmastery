@@ -24,6 +24,7 @@ global $CFG;
 require_once($CFG->dirroot . '/mod/vocabmastery/tests/fixtures/fake_transport.php');
 require_once($CFG->libdir . '/adminlib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(activation::class)]
 /**
  * Activation (access check, live price, one-time unlock) against a scripted LMS Labs.
  *
@@ -32,8 +33,8 @@ require_once($CFG->libdir . '/adminlib.php');
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\local\activation
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(activation::class)]
 final class activation_test extends \advanced_testcase {
     /** Release checksum used by the fake manifest. */
     public const SHA = '0edd4302132160b24226d0022de83f23f840a1574c31cd1f9233b19d745ba613';

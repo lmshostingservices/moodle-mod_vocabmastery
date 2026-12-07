@@ -21,14 +21,15 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/webservice/tests/helpers.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(report_item::class)]
 /**
  * Learners report a problem with a word.
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\external\report_item
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(report_item::class)]
 final class report_item_test extends \externallib_advanced_testcase {
     public function test_report_is_saved_once_per_learner_and_word(): void {
         global $DB;

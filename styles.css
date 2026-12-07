@@ -409,6 +409,7 @@
 }
 
 .vm-app .vm-hero-title {
+    /* stylelint-disable-next-line csstree/validator */
     font-size: clamp(1.45rem, 3.2vw, 1.9rem);
     font-weight: 750;
     letter-spacing: -.025em;
@@ -1380,6 +1381,7 @@
 }
 
 .vm-app .vm-tr-prompt {
+    /* stylelint-disable-next-line csstree/validator */
     font-size: clamp(2rem, 7vw, 3rem);
     font-weight: 750;
     letter-spacing: -.035em;
@@ -2351,6 +2353,7 @@
     border: 1px solid var(--vm-border);
     border-radius: var(--vm-radius-md);
     background: var(--vm-subtle);
+    /* stylelint-disable-next-line csstree/validator */
     min-width: min(100%, 280px);
 }
 

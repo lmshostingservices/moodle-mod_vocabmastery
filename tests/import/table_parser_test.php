@@ -16,15 +16,17 @@
 
 namespace mod_vocabmastery\import;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\table_parser::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\importer::class)]
 /**
  * Tests for table (paste / CSV / Excel) import.
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\import\table_parser
+ * @covers     \mod_vocabmastery\import\importer
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\table_parser::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\import\importer::class)]
 final class table_parser_test extends \advanced_testcase {
     public function test_parse_pasted_text_and_guess_mapping(): void {
         $rows = table_parser::parse_text("Artikel\tWort\tEnglisch\nder\tVater\tfather\ndie\tMutter\tmother\ndas\tKind\tchild");

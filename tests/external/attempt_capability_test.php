@@ -23,17 +23,21 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/webservice/tests/helpers.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(start_session::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(record_response::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(finish_session::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(instance::class)]
 /**
  * The training web services must enforce mod/vocabmastery:attempt, not only :view.
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\external\start_session
+ * @covers     \mod_vocabmastery\external\record_response
+ * @covers     \mod_vocabmastery\external\finish_session
+ * @covers     \mod_vocabmastery\instance
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(start_session::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(record_response::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(finish_session::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(instance::class)]
 final class attempt_capability_test extends \externallib_advanced_testcase {
     /** @var \stdClass */
     protected $course;

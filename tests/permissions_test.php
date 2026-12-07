@@ -16,15 +16,17 @@
 
 namespace mod_vocabmastery;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\instance::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\local\roles::class)]
 /**
  * Tests for the default permissions (1.2.0: managing vocabulary is manager-only).
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\instance
+ * @covers     \mod_vocabmastery\local\roles
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\instance::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\local\roles::class)]
 final class permissions_test extends \advanced_testcase {
     /**
      * Make the test site look like one without the Premium SaaS theme (the theme may be in the code base).

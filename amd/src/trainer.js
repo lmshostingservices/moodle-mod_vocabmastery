@@ -324,10 +324,12 @@ const finishAndSummarise = () => {
             if (session !== s || s.exiting) {
                 return null;
             }
+            // eslint-disable-next-line promise/no-nesting
             return showSummary(r).catch(Notification.exception);
         })
         .catch(() => {
             if (session === s && !s.exiting) {
+                // eslint-disable-next-line promise/no-nesting
                 showFinishError(s).catch(Notification.exception);
             }
         });
@@ -787,6 +789,7 @@ const band = (pct) => {
 
 const RING = 2 * Math.PI * 52;
 
+// eslint-disable-next-line complexity
 const showSummary = (r) => {
     const s = session;
     stopTimer(s);
@@ -893,6 +896,7 @@ const showSummary = (r) => {
         itemid: x.itemid,
         ok: x.iscorrect,
         full: x.prefix ? `${x.correct} ${x.prompt}` : `${x.prompt} → ${x.correct}`,
+        // eslint-disable-next-line no-nested-ternary
         given: x.iscorrect ? '' : (x.given ? str('youranswer', x.given) : str('noanswer')),
         translation: x.translation,
         reportlabel: str('report'),
@@ -1117,6 +1121,7 @@ const start = (mode, topicid, setid, itemids) => {
         });
 };
 
+// eslint-disable-next-line complexity
 const onStageAction = (action, target) => {
     const s = session;
     switch (action) {
@@ -1199,6 +1204,7 @@ const onStageAction = (action, target) => {
     }
 };
 
+// eslint-disable-next-line complexity
 const onKey = (e) => {
     const s = session;
     if (!s || !s.ui || e.ctrlKey || e.metaKey || e.altKey) {

@@ -16,16 +16,19 @@
 
 namespace mod_vocabmastery;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\engine::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\progress::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\content::class)]
 /**
  * Tests for grade and progress integrity (fixes from the 0.9.5 audit).
  *
  * @package    mod_vocabmastery
  * @copyright  2026 LMS Hosting Services
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \mod_vocabmastery\engine
+ * @covers     \mod_vocabmastery\progress
+ * @covers     \mod_vocabmastery\content
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\engine::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\progress::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\mod_vocabmastery\content::class)]
 final class integrity_test extends \advanced_testcase {
     /**
      * Activity with one topic of three nouns and an enrolled student.
